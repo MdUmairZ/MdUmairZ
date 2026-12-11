@@ -32,7 +32,7 @@
     <tr>
       <td align="center" valign="middle" width="52%">
         <strong>TOP LANGUAGES</strong><br /><br />
-        <a href="https://github.com/MdUmairZ/MdUmairZ/actions/workflows/snake.yml"><img src="https://raw.githubusercontent.com/MdUmairZ/MdUmairZ/output/top-languages.svg" alt="Top programming languages from public repositories, dark theme, English labels" /></a>
+        <a href="https://github.com/MdUmairZ/MdUmairZ/actions/workflows/snake.yml"><img src="https://raw.githubusercontent.com/MdUmairZ/MdUmairZ/refs/heads/output/top-languages.svg" alt="Top programming languages from public repositories, dark theme, English labels" /></a>
       </td>
       <td align="center" valign="middle" width="48%">
         <strong>TECHNOLOGIES &amp; SKILLS</strong><br /><br />
