@@ -1,6 +1,6 @@
 <div align="center">
   <img src=".github/profile-banner.svg" alt="Mohammed Umair Z — Developer, Coder, AI & ML Enthusiast" width="100%" />
-  <p><a href="mailto:zmohammedumair@gmail.com"><img src=".github/icons/email.svg" align="absmiddle" width="20" height="20" alt="Email icon" />&nbsp;<img src="https://img.shields.io/badge/EMAIL-050608?style=for-the-badge&logo=gmail&logoColor=82ff8c&labelColor=050608" alt="Email" /></a>&nbsp;&nbsp;<a href="https://github.com/MdUmairZ?tab=repositories"><img src=".github/icons/projects.svg" align="absmiddle" width="20" height="20" alt="Projects icon" />&nbsp;<img src="https://img.shields.io/badge/PROJECTS-050608?style=for-the-badge&logo=github&logoColor=82ff8c&labelColor=050608" alt="Projects" /></a></p>
+  <p><a href="mailto:zmohammedumair@gmail.com"><img src="https://img.shields.io/badge/EMAIL-10141b?style=for-the-badge&logo=gmail&logoColor=82ff8c&labelColor=10141b" alt="Email" /></a>&nbsp;&nbsp;<a href="https://github.com/MdUmairZ?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-10141b?style=for-the-badge&logo=github&logoColor=82ff8c&labelColor=10141b" alt="Projects" /></a></p>
 </div>
 
 <h2 align="center"><img src=".github/assets/about-me.svg" alt="About Me" width="100%" /></h2>
@@ -75,9 +75,9 @@
 <h2 align="center"><img src=".github/assets/lets-connect.svg" alt="Let's Connect" width="100%" /></h2>
 
 <div align="center">
-  <a href="mailto:zmohammedumair@gmail.com"><img src=".github/icons/email.svg" align="absmiddle" width="20" height="20" alt="" />&nbsp; EMAIL</a>
+  <a href="mailto:zmohammedumair@gmail.com">✉️&nbsp; EMAIL</a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="https://github.com/MdUmairZ?tab=repositories"><img src=".github/icons/projects.svg" align="absmiddle" width="20" height="20" alt="" />&nbsp; ALL PROJECTS</a>
+  <a href="https://github.com/MdUmairZ?tab=repositories">💻&nbsp; ALL PROJECTS</a>
   <br /><br />
   <sub>Have an idea or want to build something together? Drop me a message.</sub>
 </div>
